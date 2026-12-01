@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="92" viewBox="0 0 168 92" role="img" aria-label="INSTAGRAM: @shubhamvbuilds"><style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6f0ff}
+.dim{fill:#9fbde0}
+.amber{fill:#ffc857}
+.fade{animation:fade .8s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.arrow{animation:nudge 2.4s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translate(2px,-2px)}}</style>
+<defs>
+ <pattern id="gcinstagram" width="10" height="10" patternUnits="userSpaceOnUse">
+  <path d="M10 0H0V10" fill="none" stroke="#ffffff12" stroke-width="1"/></pattern>
+ <pattern id="Gcinstagram" width="50" height="50" patternUnits="userSpaceOnUse">
+  <rect width="50" height="50" fill="url(#gcinstagram)"/>
+  <path d="M50 0H0V50" fill="none" stroke="#ffffff24" stroke-width="1"/></pattern>
+ <radialGradient id="vcinstagram" cx="50%" cy="40%" r="75%">
+  <stop offset="0" stop-color="#0f4c8a"/><stop offset="1" stop-color="#0b3d70"/></radialGradient>
+</defs>
+<rect width="168" height="92" rx="10" fill="url(#vcinstagram)"/>
+<rect width="168" height="92" rx="10" fill="url(#Gcinstagram)"/>
+<rect x="8" y="8" width="152" height="76" rx="4" fill="none" stroke="#e6f0ff" stroke-opacity=".55"
+ stroke-width="1" stroke-dasharray="520" stroke-dashoffset="520" style="animation:draw 1.6s ease-out forwards"/>
+
+<g class="fade" style="animation-delay:0.78s">
+<text x="18" y="32" font-size="9" class="dim" letter-spacing="2">C-05 · INSTAGRAM</text>
+<text x="18" y="56" font-size="10.5" font-weight="700">@shubhamvbuilds</text>
+<path d="M18 66H138" stroke="#ffc857" stroke-width=".9" stroke-dasharray="3 3"/>
+<text x="150" y="70" font-size="12" class="amber arrow" text-anchor="end">↗</text></g></svg>

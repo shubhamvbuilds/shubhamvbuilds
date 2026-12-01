@@ -38,6 +38,15 @@ BOM = [
     ("INFRA", "Cloudflare Workers · Vercel · Docker · GitHub Actions", False),
 ]
 
+# (key, label, handle shown on the card); URLs live in README.md
+CONTACTS = [
+    ("site", "WEBSITE", "shubham-codes.vercel.app"),
+    ("linkedin", "LINKEDIN", "a-shubham-verma"),
+    ("x", "X", "@shubhamvbuilds"),
+    ("youtube", "YOUTUBE", "@shubhamvbuilds"),
+    ("instagram", "INSTAGRAM", "@shubhamvbuilds"),
+]
+
 OUT = Path(__file__).resolve().parent.parent / "cards"
 
 # Blueprint palette
@@ -160,7 +169,7 @@ def hero(today, total):
         ("DRAWN BY", "Shubham Verma"),
         ("LOCATION", "India  IN"),
         ("REVISED", today.isoformat()),
-        ("SHEET", "01 / 04"),
+        ("SHEET", "01 / 05"),
     ]
     bx, by, bw, rh = 590, 108, 222, 26
     block = f'<g class="fade" style="animation-delay:.9s">'
@@ -401,6 +410,22 @@ def bom():
     return svg(w, h, body, css, "Bill of materials: " + "; ".join(f"{a}: {p}" for a, p, _ in BOM))
 
 
+def contact_card(i, key, label, handle):
+    """One link tile; five sit side by side at 20% width each."""
+    w, h = 168, 92
+    handle = handle if len(handle) <= 24 else handle[:23] + "…"
+    fs = 10.5 if len(handle) <= 20 else 9.2
+    body = paper(w, h, f"c{key}") + f"""
+<g class="fade" style="animation-delay:{.3 + i*.12:.2f}s">
+<text x="18" y="32" font-size="9" class="dim" letter-spacing="2">C-{i+1:02d} · {label}</text>
+<text x="18" y="56" font-size="{fs}" font-weight="700">{escape(handle)}</text>
+<path d="M18 66H{w-30}" stroke="{AMBER}" stroke-width=".9" stroke-dasharray="3 3"/>
+<text x="{w-18}" y="70" font-size="12" class="amber arrow" text-anchor="end">↗</text></g>"""
+    css = """.arrow{animation:nudge 2.4s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translate(2px,-2px)}}"""
+    return svg(w, h, body, css, f"{label}: {handle}")
+
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -412,9 +437,12 @@ def main():
         "hero.svg": hero(today, cal["totalContributions"]),
         "skyline.svg": skyline(cal, today),
         "stats.svg": stats(user, repos, cal["totalContributions"]),
-        "title-projects.svg": title("FIG. 03 — ON THE DRAFTING TABLE", "SHEET 03 / 04"),
+        "title-projects.svg": title("FIG. 03 — ON THE DRAFTING TABLE", "SHEET 03 / 05"),
         "bom.svg": bom(),
+        "title-contact.svg": title("FIG. 05 — CONTACT POINTS", "SHEET 05 / 05"),
     }
+    for i, (key, label, handle) in enumerate(CONTACTS):
+        files[f"contact-{key}.svg"] = contact_card(i, key, label, handle)
     for n, name in enumerate(FEATURED, 1):
         if name in by_name:
             files[f"repo-{name}.svg"] = repo_card(by_name[name], n, today)
