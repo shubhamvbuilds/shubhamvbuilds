@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="168" viewBox="0 0 280 168" role="img" aria-label="summify-ai: An AI-driven application that converts long articles into concise summaries by simply inputting the article URL. "><style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6f0ff}
+.dim{fill:#9fbde0}
+.amber{fill:#ffc857}
+.fade{animation:fade .8s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+ <pattern id="gr6" width="10" height="10" patternUnits="userSpaceOnUse">
+  <path d="M10 0H0V10" fill="none" stroke="#ffffff12" stroke-width="1"/></pattern>
+ <pattern id="Gr6" width="50" height="50" patternUnits="userSpaceOnUse">
+  <rect width="50" height="50" fill="url(#gr6)"/>
+  <path d="M50 0H0V50" fill="none" stroke="#ffffff24" stroke-width="1"/></pattern>
+ <radialGradient id="vr6" cx="50%" cy="40%" r="75%">
+  <stop offset="0" stop-color="#0f4c8a"/><stop offset="1" stop-color="#0b3d70"/></radialGradient>
+</defs>
+<rect width="280" height="168" rx="10" fill="url(#vr6)"/>
+<rect width="280" height="168" rx="10" fill="url(#Gr6)"/>
+<rect x="8" y="8" width="264" height="152" rx="4" fill="none" stroke="#e6f0ff" stroke-opacity=".55"
+ stroke-width="1" stroke-dasharray="896" stroke-dashoffset="896" style="animation:draw 1.6s ease-out forwards"/>
+
+<text x="22" y="34" font-size="9" class="dim" letter-spacing="2">PART P-06</text>
+<g transform="rotate(-6 228 30)" class="fade" style="animation-delay:1s">
+ <rect x="192" y="18" width="70" height="22" rx="3" fill="none" stroke="#ffc857" stroke-width="1.3"/>
+ <text x="227" y="33" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="2" style="fill:#ffc857">ACTIVE</text></g>
+<text x="22" y="60" font-size="15" font-weight="700">summify-ai</text>
+<text x="22" y="84" font-size="10.5" class="dim">An AI-driven application that</text><text x="22" y="99" font-size="10.5" class="dim">converts long articles into concise</text><text x="22" y="114" font-size="10.5" class="dim">summaries by simply inputting the…</text>
+<line x1="22" y1="130" x2="258" y2="130" stroke="#e6f0ff" stroke-opacity=".25"/>
+<circle cx="27" cy="147" r="4.5" fill="#3178c6"/>
+<text x="38" y="151" font-size="10">TypeScript</text>
+<text x="128" y="151" font-size="10"><tspan class="amber">★</tspan> 2</text>
+<text x="258" y="151" font-size="10" class="dim" text-anchor="end">7d ago</text></svg>

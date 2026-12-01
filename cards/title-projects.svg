@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="58" viewBox="0 0 840 58" role="img" aria-label="FIG. 03 — ON THE DRAFTING TABLE"><style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6f0ff}
+.dim{fill:#9fbde0}
+.amber{fill:#ffc857}
+.fade{animation:fade .8s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+text{fill:#7f9cc0}.dim{fill:#7f9cc0}</style>
+<text x="34" y="34" font-size="11" class="dim" letter-spacing="3">FIG. 03 — ON THE DRAFTING TABLE</text>
+<text x="806" y="34" font-size="9.5" class="dim" text-anchor="end" letter-spacing="1">SHEET 03 / 04</text>
+<line x1="34" y1="45" x2="806" y2="45" stroke="#7f9cc0" stroke-dasharray="2 4"/></svg>
