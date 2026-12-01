@@ -13,6 +13,4 @@
 <a href="https://shubham-codes.vercel.app/"><img src="./cards/contact-site.svg" width="20%" alt="Website" /></a><a href="https://www.linkedin.com/in/a-shubham-verma/"><img src="./cards/contact-linkedin.svg" width="20%" alt="LinkedIn" /></a><a href="https://x.com/shubhamvbuilds"><img src="./cards/contact-x.svg" width="20%" alt="X" /></a><a href="https://www.youtube.com/@shubhamvbuilds"><img src="./cards/contact-youtube.svg" width="20%" alt="YouTube" /></a><a href="https://www.instagram.com/shubhamvbuilds/"><img src="./cards/contact-instagram.svg" width="20%" alt="Instagram" /></a>
 </div>
 
-<p align="center">
-<a href="https://shubham-codes.vercel.app/">website</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/a-shubham-verma/">linkedin</a> &nbsp;/&nbsp; <a href="https://x.com/shubhamvbuilds">x</a> &nbsp;/&nbsp; <a href="https://www.youtube.com/@shubhamvbuilds">youtube</a> &nbsp;/&nbsp; <a href="https://www.instagram.com/shubhamvbuilds/">instagram</a>
-</p>
+
