@@ -62,8 +62,12 @@ const shubham = {
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhamvbuilds&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamvbuilds&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhamvbuilds&theme=tokyonight" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhamvbuilds&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shubhamvbuilds&theme=tokyonight" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -71,7 +75,7 @@ const shubham = {
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamvbuilds&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img width="95%" src="https://ghchart.rshah.org/38bdf8/shubhamvbuilds" alt="Contribution chart" />
 </p>
 
 ---
