@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="59 repos shipped, 88 stars, main language JavaScript"><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="57 repos shipped, 86 stars, main language JavaScript"><style>
 text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6f0ff}
 .dim{fill:#9fbde0}
 .amber{fill:#ffc857}
@@ -22,11 +22,11 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
  stroke-width="1" stroke-dasharray="1944" stroke-dashoffset="1944" style="animation:draw 1.6s ease-out forwards"/>
 <g class="fade" style="animation-delay:0.30s">
 <text x="26" y="42" font-size="9.5" class="dim" letter-spacing="2">SHIPPED</text>
-<text x="26" y="80" font-size="30" font-weight="700">59</text>
+<text x="26" y="80" font-size="30" font-weight="700">57</text>
 <path d="M26 90v8M62 90v8M26 94H62" stroke="#ffc857" stroke-width=".9"/>
 <text x="26" y="113" font-size="10" class="dim">original public repos</text></g><line x1="210" y1="24" x2="210" y2="108" stroke="#e6f0ff" stroke-opacity=".3" stroke-dasharray="3 4"/><g class="fade" style="animation-delay:0.45s">
 <text x="236" y="42" font-size="9.5" class="dim" letter-spacing="2">STARS</text>
-<text x="236" y="80" font-size="30" font-weight="700">88</text>
+<text x="236" y="80" font-size="30" font-weight="700">86</text>
 <path d="M236 90v8M272 90v8M236 94H272" stroke="#ffc857" stroke-width=".9"/>
 <text x="236" y="113" font-size="10" class="dim">across own repos</text></g><line x1="420" y1="24" x2="420" y2="108" stroke="#e6f0ff" stroke-opacity=".3" stroke-dasharray="3 4"/><g class="fade" style="animation-delay:0.60s">
 <text x="446" y="42" font-size="9.5" class="dim" letter-spacing="2">MAIN MATERIAL</text>
