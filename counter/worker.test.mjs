@@ -7,7 +7,7 @@ import { test } from "node:test";
 const source = readFileSync(new URL("./worker.js", import.meta.url), "utf8");
 const { default: worker } = await import("data:text/javascript," + encodeURIComponent(source));
 
-test("views count up from 787, likes count once per visitor", async () => {
+test("views count up from 787, likes count up from 187 once per visitor", async () => {
   const db = new DatabaseSync(":memory:");
   db.exec(readFileSync(new URL("./migrations/0001_init.sql", import.meta.url), "utf8"));
   const prepare = (sql, args = []) => ({
@@ -29,5 +29,5 @@ test("views count up from 787, likes count once per visitor", async () => {
   await get("/like", { "CF-Connecting-IP": "2.2.2.2" });
   await get("/like", { "CF-Connecting-IP": "3.3.3.3", "Sec-Purpose": "prefetch" });
   await get("/like", { "CF-Connecting-IP": "4.4.4.4" }, "HEAD");
-  assert.match(await (await get("/like.svg")).text(), /aria-label="Like this profile. 2 likes"/);
+  assert.match(await (await get("/like.svg")).text(), /aria-label="Like this profile. 189 likes"/);
 });

@@ -1,4 +1,5 @@
 const PROFILE = "https://github.com/shubhamvbuilds";
+const LIKES_START = 187;
 
 // Palette and type match scripts/render.py.
 const W = 420, H = 92;
@@ -56,7 +57,7 @@ export default {
     }
     if (pathname === "/like.svg") {
       const row = await env.DB.prepare("SELECT COUNT(*) AS n FROM likes").first();
-      return likeCard(row.n);
+      return likeCard(LIKES_START + row.n);
     }
     if (pathname === "/like") {
       // Browsers may prefetch links; only a real click counts.
