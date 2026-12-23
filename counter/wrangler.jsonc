@@ -1,0 +1,12 @@
+{
+  "name": "profile-counter",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "profile-counter",
+      "database_id": "4c9689ef-ead9-42fd-a9a7-d021646aa7ae"
+    }
+  ]
+}

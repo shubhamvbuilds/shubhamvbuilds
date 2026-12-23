@@ -3,6 +3,7 @@
      this block free of blank lines and keep each row of cards on one line with no spaces. -->
 <div align="center">
 <a href="https://shubham-codes.vercel.app/"><img src="./cards/hero.svg" width="100%" alt="Shubham Verma. Full-stack engineer, builds AI products, India. just working, learning, experimenting, and building." /></a><br>
+<img src="https://profile-counter.shubhamvbuilds.workers.dev/views.svg" width="50%" alt="Profile views" /><a href="https://profile-counter.shubhamvbuilds.workers.dev/like"><img src="https://profile-counter.shubhamvbuilds.workers.dev/like.svg" width="50%" alt="Like this profile" /></a><br>
 <img src="./cards/skyline.svg" width="100%" alt="Contribution skyline: one tower per week of commits over the last 12 months, refreshed daily" /><br>
 <img src="./cards/stats.svg" width="100%" alt="Repos shipped, stars, main language and years on GitHub" /><br>
 <img src="./cards/title-projects.svg" width="100%" alt="On the drafting table" /><br>
